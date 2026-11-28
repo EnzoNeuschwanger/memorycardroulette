@@ -1,5 +1,13 @@
 # Memory Card Roulette
 
+Bitbucket link: https://eneuschw@bitbucket.org/cs322/memory-card-roulette.git
+
+Github mirror link: https://github.com/EnzoNeuschwanger/memorycardroulette.git
+
+Canvas video link:
+
+This video is also included in the repo in as Demo Video.mp4
+
 A game of chance, with Playstation memory cards.
 
 ## Dependacies/Stack
@@ -236,7 +244,5 @@ Another issue I ran into was handling games with multiple icons. As an example, 
 
 3. A general theme across all parts of the project was that HTML DOM integration in JavaScript is clunky to say the least. I tried all sorts of weird ways to modify, add or remove parts of the DOM (mainly using the .innerHTML variable) that didn't work. I figure out that using the built in functions to mess with the DOM like .getchild, nextElementSibling and createElement and making anonymous functions intead of trying to build functions out of strings to embed variables, worked WAY better.
  
-
 Readme requirements:
-* Bitbucket link at top of page
 * Canvas video link
