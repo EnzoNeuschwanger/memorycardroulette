@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<head>
+	<title>Submission - Memory Card Roulette</title>
+	<link rel="stylesheet", href="static/style.css">
+	<link rel="stylesheet", href="static/submit.css">
+	<!--Libraries-->
+	<script src="static/js/libraries/lib_bytes.js"></script>
+	<script src="static/js/libraries/lib_memoryCard.js"></script>
+	<script src="static/js/libraries/lib_icon.js"></script>
+	<script src="static/js/libraries/lib_cookies.js"></script>
+</head>
+
+
+<body>
+	<!-- Example Game Object
+	<div class="icon_object">
+		<div class="Game">
+			<canvas id="Someting" width="32" height="32"></canvas>
+			<input type="text" placeholder="Title Here"></input>
+			<div class="status ok">ASDF</div>
+		</div>
+		<div class="control">
+			<input type="checkbox">
+		</div>
+	</div>
+	-->
+	<div class="navbar"><a href='/'>Game</a> | Submit | <a href='/about'>About</a></div>
+	<div class=page_contents>
+	<input type="file" id="file_input_button" hidden/>
+	<h2>Icon submission</h2>
+	<p>Thank you for taking interest in submitting an icon!</p>
+	<center>
+	<div class='memorycard_border' id='memcard_outsides'>
+		<div class='label status_messages' id='status_messages'></div>
+
+	</div>
+	<div id='sub_buttons'></div>
+	</center>
+	<p>Memory Card Roulette runs off user submitted icons! 
+	To submit an Icon, click the above giant memory card to open a file
+	 browser and select your memory card file. Then in the memory card, 
+	 you will see a list of the file's contents and status codes below
+	 each icon. You'll be asked to 
+	 write in a name for each icon that is submitable. Once you are done,
+	  you can press submit, which will submit the icons. You can also
+	 use the check boxes on the side to select which icons you would like 
+	 to submit.</p>
+	<p>Uploads support RAW, PSP and Dexdrive formatted Memory Card files</p>
+	
+	</div>
+	<div class="legal_mumbo_jumbo">Memory Card Roulette created by Enzo Neuschwanger. <a href=/about>About</a> | <a href="/submit">Submission Guidelines</a></div>
+	<script src="static/js/submit.js"></script>
+</body>
+

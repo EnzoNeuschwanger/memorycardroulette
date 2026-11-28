@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<title>Memory Card Roulette</title>
+		<link rel="stylesheet", href="static/style.css">
+		<link rel="stylesheet", href="static/game.css">
+		<!--Libraries-->
+		<script src="static/js/libraries/lib_icon.js"></script>
+		<script src="static/js/libraries/lib_bytes.js"></script>
+		<script src="static/js/libraries/lib_cookies.js"></script>
+	</head>
+	<body>
+		<div class="navbar">Game | <a href='/submit'>Submit</a> | <a href='/about'>About</a></div>
+		<div class="gameplay_window">
+			<div class="choice_palette" id="choice_palette">
+			<!--Example item: <p class="region">NTSC | U/C</p><p>Metal Gear Solid</p><p class=game_id>BAidhere</p>-->
+				<div class="choice empty" id="1"></div>
+				<div class="choice empty" id="2"></div>
+				<div class="choice empty" id="3"></div>
+				<div class="choice empty" id="4"></div>
+				<div class="choice empty" id="5"></div>
+				<div class="choice empty" id="6"></div>
+				<div class="choice empty" id="7"></div>
+				<div class="choice empty" id="8"></div>
+
+
+			</div>
+
+			<div class="screen"><canvas id="screen" width=640 height=640></canvas></div>
+		<div class="ranking">
+			<div class="ranking_num" id="slot1"><p>1.</p><div class="guess empty"></div></div>
+			<div class="ranking_num" id="slot2"><p>2.</p><div class="guess empty"></div></div>
+			<div class="ranking_num" id="slot3"><p>3.</p><div class="guess empty"></div></div>
+			<div class="ranking_num" id="slot4"><p>4.</p><div class="guess empty"></div></div>
+		</div>
+		</div>
+		<div class="controls">	
+			<button class="face_button button_triangle b_enabled" id="settings_b" title="Settings"><img src="/static/buttons/transparent.png"></br>Settings</button>
+			<button class="face_button button_square b_disabled" id="pause_b" title="Pause Animations"><img src="/static/buttons/transparent.png"></br>Pause Animations</button>
+			<button class="face_button button_cross b_disabled" id="clear_b" title="Clear Board"><img src="/static/buttons/transparent.png"></br>Clear Board</button>
+			<button class="face_button button_circle b_disabled" id="submit_b" title="Submit"><img src="/static/buttons/transparent.png"></br>Submit</button>
+		</div>	
+		<div class="page_contents">
+			<h2>Welcome to Memory Card Roulette!</h2>
+			<p>The memory card icon guessing game</p>
+			<h3>How to play?</h3>
+			<p>Once you press the center play button, you will be given a stack of games on the left and a randomly generated icon in the center. The center icon is a mash up of icon segments from 4 different game, orded top to bottom. To guess a segment, simply drag one of the games from the left onto the right to the dotted boxes with numbers next to them. The numbers correspond to each of the 4 segments you are guessing for. Once you have filled in all four guess boxes, the submit button at the bottom will become active. Once you feel confident in your guesses, press it and your score will be tallied. </br> Make sure you are confident as once you press it, as there is no going back...</p>
+			<h3>How is the score calculated?</h3>
+			<p>Scores are scored out of 4. These actions net you points:</p>
+			<ul>
+				<li>Correct guesses of an icon segment's game awards you one point</li>
+				<li>Guessing a game that is an icon from a segment different to the one your guessing awards you half a point</li>
+			</ul>
+			<h3>How do I upload icons from my own Memory Cards?</h3>
+			<p>Assuming you have it as a file on your computer, you can use the <a href="/submit">submissions</a> page to upload your icons!</p>
+
+
+
+		</div>
+		<!-- Game Over Dialog -->
+		<dialog class="dialog gameover" id='game_over_dialog' popover>
+			<h1>Game Over!</h1>
+			<div class="gameover_flexbox">
+				<div class="score">
+					<h1 id="score">#/4</h1>
+					<p id="gameover_blurb">Some Cool Blurb here</p>
+				</div>
+				<div class="gameover_entries" id="gameover_entries">
+					<div class="guess_gameover">
+						<canvas id="gameover_1" width=32 height=32></canvas>
+						<p>One</p>
+						<p>ID</p>
+					</div>
+					<div class="guess_gameover">
+						<canvas id="gameover_2" width=32 height=32></canvas>
+						<p>Two</p>
+						<p>ID</p>
+					</div>
+					<div class="guess_gameover">
+						<canvas id="gameover_3" width=32 height=32></canvas>
+						<p>Three</p>
+						<p>ID</p>
+					</div>
+					<div class="guess_gameover">
+						<canvas id="gameover_4" width=32 height=32></canvas>
+						<p>Four</p>
+						<p>ID</p>
+					</div>
+				</div>
+			</div>
+			<div class="gameover_controls">
+				<button class="face_button button_cross b_enabled" id="close_b" title="Close Dialog"><img src="/static/buttons/transparent.png"></br>Close</button>
+				<button class="face_button button_circle b_enabled" id="play_b" title="Play Again"><img src="/static/buttons/transparent.png"></br>Play Again</button>
+
+
+			</div>
+
+		</dialog>
+	<!-- Settings dialog-->
+	<dialog class="dialog settings" id='settings_dialog' popover>
+				<h2>Game Settings</h2>
+				<div class="setting_content">
+					<div class="test_image">
+						<canvas id="test_image" width=160 height=160></canvas>
+						<p>Sample Image</p>
+						<p style='font-size: small;'>(icon will only start animating when you start game)</p>
+					</div>
+				<div class="switch_box">	
+				<button class="face_button button_analog b_enabled" id="transparency_set_b" title="Toggle Transparency"><img src="/static/buttons/transparent.png"></br>Toggle Transparency</button>
+				<button class="face_button button_analog b_enabled" id="ani_default_b" title="Start Animations by Default"><img src="/static/buttons/transparent.png"></br>Start Animations by Default</button>
+				<button class="face_button button_cross b_enabled" id="clear_cookies_b" title="Clear Cookies"><img src="/static/buttons/transparent.png"></br>Clear Cookies</button>
+
+
+				</div>
+				</div>
+				<div class="settings_bottom">
+				<button class="face_button button_cross b_enabled" id="close_settings_b" title="Close Settings"><img src="/static/buttons/transparent.png"></br>Close</button>
+				</div>
+
+			</div>
+
+		</dialog>
+
+
+		<div class="legal_mumbo_jumbo">Memory Card Roulette created by Enzo Neuschwanger. <a href=/about>About</a> | <a href="/submit">Submission Guidelines</a></div>
+	</body>
+	<script src="static/js/game.js"></script>
+
+</html>

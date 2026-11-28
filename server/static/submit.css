@@ -1,0 +1,79 @@
+.memorycard_border {
+	border-style: solid;
+	border-width: 10px;
+	border-color: black;
+	width: 399px;
+	min-height: 500px;
+	border-radius: 5px 5px 50px 50px;
+	background-color: #e2dedc;
+	background-image: url('assets/memcard_tri.svg');
+	background-repeat: no-repeat;
+	background-position-x: 50%;
+	background-position-y: 10px;
+
+
+	display: flex;
+	flex-direction: column-reverse;
+	align-items: center;
+}
+
+.label {
+	width: 299px;
+	border-left-color: #908890;
+	border-top-color: #908890;
+	border-right-color: white;
+	border-bottom-color: white;
+	border-width: 5px;
+	border-style: solid;
+	border-radius: 3px;
+	background-color: #f0f0f0;
+	margin-top: 310px;
+	margin-bottom: 20px;
+	min-height: 200px;
+
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	text-align: center;
+
+	color: black;
+	text-shadow: 0px 0px black;
+}
+
+.icon_object {
+	width: 100%;
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	border-color: #000000;
+	border-width: 0px;
+	border-bottom: 3px;
+	padding-top: 2px;
+	border-style: solid;
+}
+
+
+.game canvas{
+	vertical-align: middle;
+	padding-right: 2px;
+}
+
+.status{
+	font-size: small;
+	color: black;
+	text-shadow: 0px 0px black;
+	background-color: cyan;
+}
+
+.status.ok{
+	background-color: #37cbd2;
+}
+
+.status.bad{
+	background-color: #d45e64;
+}
+
+.icon_object.bad{
+	background-color: red;
+}

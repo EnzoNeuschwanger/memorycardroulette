@@ -1,0 +1,262 @@
+/*Gameplay Window*/
+.gameplay_window {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	padding: 5px;
+}
+
+.buttons {
+	width: 300px;
+	display: flex;
+	flex-direction: column;
+}
+
+.options {
+	background: #b5b5b7;
+	background-image: radial-gradient(circle, #7775fa, #000000);
+	border-radius: 200px;
+	width: 300px;
+	height: 300px;
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+
+}
+
+
+.frame_skip {
+	background-image: radial-gradient(circle, #7775fa, #000000);
+	border-radius: 100px;
+	width: 200px;
+	height: 200px;
+	display: flex;
+	flex-direction: row;
+	justify-content: center;
+}
+
+.frame_skip div{
+	width: 100px;
+	padding: 16px;
+	padding-top: 45%;
+}
+
+.screen {
+	padding: 10px;
+	background: #3c3c3f;
+	border-style: solid;
+	border-color: #000000;
+
+}
+
+.ranking {
+	display: flex;
+	flex-direction: column;
+}
+
+.ranking .ranking_num{
+	display: flex;
+	vertical-align: super;
+	border-style: solid;
+	border-width: 16px;
+	border-image: url(assets/border.png) 16 stretch;
+	height: 131px;
+	margin-top: 5px;
+	background-color: #15174590;
+	align-items: center;
+
+}
+
+.guess {
+	width: 420px;
+	height: 40px;
+	padding-bottom: auto;
+	margin: 4px;
+	text-align: center;
+	color: white;
+	text-shadow: 0px 0px white;
+	vertical-align: middle;
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+}
+
+.guess.empty {
+	border-style: dotted;
+	border-color: black;
+}
+
+.guess.filled {
+	border-style: solid;
+	border-color: #FFFFFF50;
+	background-color: black;
+	border-radius: 3px 3px 3px 3px;
+	cursor: grab;
+	transition: border-color 0.5s;
+}
+
+.guess.filled.correct {
+	border-color: green;
+}
+
+.guess.filled.incorrect {
+	border-color: red;
+}
+
+.guess.filled.semicorrect {
+	border-color: yellow;
+}
+
+.guess.filled p {
+	margin: 10px;
+	vertical-align: middle;
+}
+
+
+/*choices Palette*/
+.choice_palette {
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	margin-top: 10px;
+	background: #15174590;
+}
+
+
+.choice_palette .choice{
+	width: 420px;
+	height: 40px;
+	padding-bottom: auto;
+	margin: 4px;
+	text-align: center;
+	color: white;
+	text-shadow: 0px 0px white;
+	vertical-align: middle;
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+}
+
+
+
+.region{
+	font-size: xx-small;
+	color: black;
+	background: white;
+	padding: 0px;
+	/*line-height: 20px;*/
+
+}
+
+.game_id{
+	font-size: xx-small;
+	padding 0px;
+	/*line-height: 23px;*/
+
+}
+
+.choice_palette .choice p{
+	margin: 10px;
+	vertical-align: middle;
+}
+
+.choice_palette .choice.filled{
+	border-style: solid;
+	border-color: #FFFFFF50;
+	background-color: black;
+	border-radius: 3px 3px 3px 3px;
+	cursor: grab;
+
+}
+
+.choice_palette .choice.empty{
+	border-style: dotted;
+	border-color: #FFFFFF50;
+	border-radius: 3px 3px 3px 3px;
+
+}
+
+.controls {
+	border-width: 4px;
+	border-style: solid;
+	border-color: #5756bf;
+	background-image: radial-gradient(circle, #7775fa, #080b2e);
+	margin-bottom: 10px;
+	margin-top: 10px;
+	width: 50%;
+	text-align: center;
+	margin: auto;
+}
+
+.page_contents {
+	margin: 5px;
+}
+
+.clickable {
+	cursor: pointer;
+}
+
+/* Settings */
+
+.setting_content {
+	display: flex;
+	background: #15174590;
+}
+
+.switch_box {
+	display: flex;
+	flex-direction: column;
+}
+
+.test_image{
+	text-align: center;
+}
+
+.settings_bottom {
+	text-align: center;
+	background: #15174590;
+}
+
+.gameover_flexbox{
+	display: flex;
+	justify-content: space-between;
+}
+
+.score h1{
+	text-align: center;
+	font-size: 100px
+}
+
+.gameover_entries{
+	display: flex;
+	flex-direction: column;
+	align-items: stretch;
+}
+
+.gameover_controls{
+	text-align: center;
+}
+
+.guess_gameover {
+	width: 480px;
+	height: 40px;
+	padding-bottom: auto;
+	margin: 4px;
+	text-align: center;
+	color: white;
+	text-shadow: 0px 0px white;
+	vertical-align: middle;
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	border-style: solid;
+	border-color: #FFFFFF50;
+	background-color: black;
+	border-radius: 3px 3px 3px 3px;
+}
+
+.guess_gameover p {
+	margin: 10px;
+	vertical-align: middle;
+}
+
