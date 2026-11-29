@@ -4,7 +4,7 @@ Bitbucket link: https://eneuschw@bitbucket.org/cs322/memory-card-roulette.git
 
 Github mirror link: https://github.com/EnzoNeuschwanger/memorycardroulette.git
 
-Canvas video link:
+Canvas video link (I couldn't figure out how to link to the video, so it's included in both the repo and the canvas submission).
 
 This video is also included in the repo in as Demo Video.mp4
 
@@ -243,6 +243,3 @@ Another issue I ran into was handling games with multiple icons. As an example, 
 2. Getting animations running was daunting. I had no idea where to start, so I used google and it told me of a few JavaScript functions such as setInterval, setTimeout and requestAnimationFrame. I am somewhat familar with SetInterval, as I've written some things in ActionScript 2.0 in Flash (My little bits of AS 2 knowledge have gone along way here). Although, I decided on setTimeout, since it would give me finer control of when to stop animations (I essentially treated it as a recursive function, by having it call setTimeout with it's function and updated variables). As I worked on it finding and fixing edge cases (for example: transparent icons drawing over eachother causing the icon behind to be visible), it snowballed it a whole icon redrawing system. The best part was that SetTimeout didn't work, as animations from it were extremely choppy (it's not designed for animation). Thankfully, requestAnimationFrame was similar enough to setTimeout that it was easy to rewrite that bit to use it.
 
 3. A general theme across all parts of the project was that HTML DOM integration in JavaScript is clunky to say the least. I tried all sorts of weird ways to modify, add or remove parts of the DOM (mainly using the .innerHTML variable) that didn't work. I figure out that using the built in functions to mess with the DOM like .getchild, nextElementSibling and createElement and making anonymous functions intead of trying to build functions out of strings to embed variables, worked WAY better.
- 
-Readme requirements:
-* Canvas video link
